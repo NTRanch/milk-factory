@@ -8,7 +8,10 @@ studied game are included: every tuning number in
 measured from, and the roster content is estate-original placeholder
 data only.
 
-## What the crate models
+<div align="center">
+
+<details>
+<summary><strong>What the crate models</strong></summary>
 
 - A continuous per-girl stamina production cycle — rest regeneration,
   session auto-start at full stamina, production against a bare
@@ -30,20 +33,29 @@ data only.
   extending the roster is a data-only change — the loader bounds it
   (≤ 18, indices sequential from 1) and refuses unknown fields.
 
-## Dual-target law
+</details>
+
+<details>
+<summary><strong>Dual-target law</strong></summary>
 
 The remake programme ships every title on native Linux **and** Android
 from this one crate plus its data file. Platform shells bind to the
 crate; the systems and data live here only.
 
-## Determinism
+</details>
+
+<details>
+<summary><strong>Determinism</strong></summary>
 
 Sessions are deterministic: a fixed input stream replays to a fixed
 trajectory hash (FNV-1a 64). The fixture is exercised by the test
 suite, and the same hash must match on Linux and Android (the
 programme's S7 gate).
 
-## Build and test
+</details>
+
+<details>
+<summary><strong>Build and test</strong></summary>
 
 ```sh
 cargo build
@@ -51,8 +63,15 @@ cargo test
 cargo run --bin milkfactory-smoke   # full-loop session; prints the smoke line
 ```
 
-## License
+</details>
+
+<details>
+<summary><strong>License</strong></summary>
 
 BSD 2-Clause. See `LICENSE`. The studied game remains the property of
 its respective developer; this repository is an independent
 reimplementation of measured behaviour.
+
+</details>
+
+</div>
