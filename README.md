@@ -56,3 +56,7 @@ cargo run --bin milkfactory-smoke   # full-loop session; prints the smoke line
 BSD 2-Clause. See `LICENSE`. The studied game remains the property of
 its respective developer; this repository is an independent
 reimplementation of measured behaviour.
+
+## Version
+
+0.5.0 — procedure alignment: this crate adopts the amended `local-remake-a-game` procedure (the Phase 2 amendments of 2026-12-02). Version stamp only; no dynamics or behaviour changes.
